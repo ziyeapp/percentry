@@ -1,0 +1,2 @@
+# percentry
+在Mac桌面组件和menu bar中显示Codex和Claude余量百分比
